@@ -6,6 +6,7 @@ on:
       - main
   pull_request:
   repository_dispatch:
+  workflow_dispatch:
 
 concurrency:
   group: deploy-worker-${{ github.ref }}
